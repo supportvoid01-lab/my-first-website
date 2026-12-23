@@ -200,6 +200,80 @@ footer {
     <p>Contact details will be updated soon.</p>
 </section>
 
+<section id="admission" style="background:#eaf3ff; padding:50px 20px;">
+
+<h2 style="text-align:center;color:#073b78;">
+Student Admission Form
+</h2>
+
+<form id="admissionForm"
+style="max-width:500px;margin:auto;background:white;
+padding:25px;border-radius:12px;">
+
+<label>Student Name</label>
+<input type="text" placeholder="Enter Your Name" required>
+
+<br><br>
+
+<label>Mobile Number</label>
+<input type="tel" placeholder="Enter Mobile Number"
+pattern="[0-9]{10}" required>
+
+<br><br>
+
+<label>Email Address</label>
+<input type="email" placeholder="Enter Email">
+
+<br><br>
+
+<label>Select Course</label>
+<select required>
+<option value="">Choose Your Course</option>
+<option>DCA</option>
+<option>PGDCA</option>
+<option>Tally Prime</option>
+<option>Basic Computer</option>
+<option>CPCT</option>
+<option>Typing</option>
+</select>
+
+<br><br>
+
+<label>Address</label>
+<textarea placeholder="Enter Your Address"
+rows="3" style="width:100%;"></textarea>
+
+<br><br>
+
+<button type="submit"
+style="background:#073b78;color:white;
+padding:13px;width:100%;border:0;border-radius:6px;">
+Submit Admission Form
+</button>
+
+</form>
+</section>
+
+<style>
+#admission input,
+#admission select,
+#admission textarea {
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    box-sizing:border-box;
+}
+</style>
+
+<script>
+document.getElementById("admissionForm")
+.addEventListener("submit", function(event) {
+    event.preventDefault();
+    alert("Demo Form Submitted Successfully!");
+});
+</script>
+
 <footer>
     <p>© 2026 RAM COMPUTER & IT</p>
     <p>All Rights Reserved.</p>
