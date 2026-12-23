@@ -4,127 +4,46 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>RAM COMPUTER & IT</title>
+<title>RAM COMPUTER & IT | Computer Institute</title>
+<meta name="description" content="Learn DCA, PGDCA, Tally Prime, Basic Computer, CPCT and Typing at RAM COMPUTER & IT.">
 
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background: #f4f8ff;
-    color: #172b4d;
-}
-
-nav {
-    background: #073b78;
-    color: white;
-    padding: 20px 7%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-.logo {
-    font-size: 23px;
-    font-weight: bold;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin-left: 18px;
-}
-
-.hero {
-    background: linear-gradient(120deg, #073b78, #1685d8);
-    color: white;
-    text-align: center;
-    padding: 90px 20px;
-}
-
-.hero h1 {
-    font-size: 40px;
-    margin-bottom: 15px;
-}
-
-.hero p {
-    font-size: 18px;
-    margin-bottom: 25px;
-}
-
-.btn {
-    display: inline-block;
-    background: white;
-    color: #073b78;
-    padding: 13px 25px;
-    border-radius: 7px;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-section {
-    padding: 60px 7%;
-    text-align: center;
-}
-
-h2 {
-    color: #073b78;
-    margin-bottom: 25px;
-}
-
-.course-container {
-    display: grid;
-    grid-template-columns:
-    repeat(auto-fit, minmax(180px, 1fr));
-    gap: 20px;
-}
-
-.course {
-    background: white;
-    padding: 30px 15px;
-    border-radius: 12px;
-    box-shadow: 0 3px 15px #dce6f5;
-}
-
-.course h3 {
-    color: #1269b5;
-    margin-bottom: 10px;
-}
-
-.about {
-    background: white;
-}
-
-.contact {
-    background: #e5f1ff;
-}
-
-footer {
-    background: #073b78;
-    color: white;
-    text-align: center;
-    padding: 22px;
-}
-
-@media(max-width:600px) {
-    nav {
-        justify-content: center;
-        text-align: center;
-    }
-
-    nav a {
-        margin: 5px;
-    }
-
-    .hero h1 {
-        font-size: 29px;
-    }
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f4f8ff;color:#172b4d;line-height:1.6}
+nav{background:#073b78;color:white;padding:16px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-size:22px;font-weight:bold}
+nav a{color:white;text-decoration:none;margin:0 8px;font-size:14px}
+nav a:hover{color:#ffd166}
+.hero{background:linear-gradient(120deg,#073b78,#1685d8);color:white;text-align:center;padding:85px 20px}
+.hero h1{font-size:38px;margin-bottom:12px}
+.hero p{font-size:18px;margin-bottom:25px}
+.btn{display:inline-block;background:#fff;color:#073b78;padding:12px 24px;border-radius:7px;text-decoration:none;font-weight:bold}
+.btn:hover{background:#ffd166}
+section{padding:60px 7%;text-align:center}
+h2{color:#073b78;margin-bottom:25px;font-size:29px}
+.course-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:20px}
+.course{background:white;padding:28px 15px;border-radius:12px;box-shadow:0 3px 15px #dce6f5;transition:.2s}
+.course:hover{transform:translateY(-5px)}
+.course h3{color:#1269b5;margin-bottom:10px}
+.course-icon{font-size:32px;margin-bottom:8px}
+.about{background:white}
+.about p{max-width:750px;margin:auto}
+.contact{background:#e5f1ff}
+.admission{background:#eaf3ff}
+form{max-width:550px;margin:auto;background:white;padding:28px;border-radius:12px;box-shadow:0 3px 15px #dce6f5;text-align:left}
+label{display:block;margin:12px 0 5px;font-weight:bold}
+input,select,textarea{width:100%;padding:12px;border:1px solid #ccd5e1;border-radius:6px;font-size:15px}
+textarea{resize:vertical}
+.submit-btn{width:100%;margin-top:20px;background:#073b78;color:white;padding:14px;border:0;border-radius:7px;font-size:16px;font-weight:bold;cursor:pointer}
+.submit-btn:hover{background:#1269b5}
+footer{background:#073b78;color:white;text-align:center;padding:22px}
+@media(max-width:600px){
+nav{justify-content:center;text-align:center}
+nav a{display:inline-block;margin:5px}
+.hero h1{font-size:29px}
+section{padding:45px 18px}
+h2{font-size:25px}
 }
 </style>
 </head>
@@ -132,151 +51,120 @@ footer {
 <body>
 
 <nav>
-    <div class="logo">RAM COMPUTER & IT</div>
-    <div>
-        <a href="#home">Home</a>
-        <a href="#courses">Courses</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-    </div>
+<div class="logo">RAM COMPUTER & IT</div>
+<div>
+<a href="#home">Home</a>
+<a href="#courses">Courses</a>
+<a href="#about">About</a>
+<a href="#admission">Admission</a>
+<a href="#contact">Contact</a>
+</div>
 </nav>
 
 <div class="hero" id="home">
-    <h1>Welcome to RAM COMPUTER & IT</h1>
-    <p>Learn Computer Skills With Ram Sir</p>
-    <a href="#courses" class="btn">Explore Courses</a>
+<h1>Welcome to RAM COMPUTER & IT</h1>
+<p>Learn Computer Skills With Ram Sir</p>
+<p>Build Your Skills. Build Your Future.</p>
+<a href="#admission" class="btn">Apply for Admission</a>
 </div>
 
 <section id="courses">
-    <h2>Our Courses</h2>
+<h2>Our Courses</h2>
+<div class="course-container">
 
-    <div class="course-container">
+<div class="course">
+<div class="course-icon">💻</div>
+<h3>DCA</h3>
+<p>Diploma in Computer Applications</p>
+</div>
 
-        <div class="course">
-            <h3>DCA</h3>
-            <p>Diploma in Computer Applications</p>
-        </div>
+<div class="course">
+<div class="course-icon">🎓</div>
+<h3>PGDCA</h3>
+<p>Post Graduate Diploma in Computer Applications</p>
+</div>
 
-        <div class="course">
-            <h3>PGDCA</h3>
-            <p>Post Graduate Diploma in Computer Applications</p>
-        </div>
+<div class="course">
+<div class="course-icon">📊</div>
+<h3>Tally Prime</h3>
+<p>Accounting and GST Training</p>
+</div>
 
-        <div class="course">
-            <h3>Tally Prime</h3>
-            <p>Accounting and GST Training</p>
-        </div>
+<div class="course">
+<div class="course-icon">🖥️</div>
+<h3>Basic Computer</h3>
+<p>Learn Computer From Zero</p>
+</div>
 
-        <div class="course">
-            <h3>Basic Computer</h3>
-            <p>Learn Computer From Zero</p>
-        </div>
+<div class="course">
+<div class="course-icon">⌨️</div>
+<h3>CPCT</h3>
+<p>Computer Proficiency Training</p>
+</div>
 
-        <div class="course">
-            <h3>CPCT</h3>
-            <p>Computer Proficiency Training</p>
-        </div>
+<div class="course">
+<div class="course-icon">✍️</div>
+<h3>Typing</h3>
+<p>Hindi and English Typing</p>
+</div>
 
-        <div class="course">
-            <h3>Typing</h3>
-            <p>Hindi and English Typing</p>
-        </div>
-
-    </div>
+</div>
 </section>
 
 <section class="about" id="about">
-    <h2>About Our Institute</h2>
-    <p>
-        RAM COMPUTER & IT provides computer education
-        and practical training to students.
-        Learn new computer skills and build your future.
-    </p>
+<h2>About Our Institute</h2>
+<p>
+RAM COMPUTER & IT provides computer education and practical training
+to students. Our aim is to help students learn useful computer skills
+and build a better future.
+</p>
 </section>
 
-<section class="contact" id="contact">
-    <h2>Contact Us</h2>
-    <p>Admissions and Course Information</p>
-    <p>Contact details will be updated soon.</p>
-</section>
+<section class="admission" id="admission">
+<h2>Student Admission Form</h2>
+<p style="margin-bottom:20px">Fill in your details to apply for admission.</p>
 
-<section id="admission" style="background:#eaf3ff; padding:50px 20px;">
+<form action="https://script.google.com/macros/s/AKfycbxK-gEDDZ4ivpHfs585TLERMKNuEX9VOMzTlbHnV6IWBuzSDaOmK3OsuGt062dl9HNA0w/exec"
+method="POST" target="_blank">
 
-<h2 style="text-align:center;color:#073b78;">
-Student Admission Form
-</h2>
+<label>Student Name *</label>
+<input type="text" name="studentName" placeholder="Enter your full name" required>
 
-<form id="admissionForm"
-style="max-width:500px;margin:auto;background:white;
-padding:25px;border-radius:12px;">
-
-<label>Student Name</label>
-<input type="text" placeholder="Enter Your Name" required>
-
-<br><br>
-
-<label>Mobile Number</label>
-<input type="tel" placeholder="Enter Mobile Number"
-pattern="[0-9]{10}" required>
-
-<br><br>
+<label>Mobile Number *</label>
+<input type="tel" name="mobile" placeholder="Enter 10 digit mobile number"
+pattern="[0-9]{10}" maxlength="10" required>
 
 <label>Email Address</label>
-<input type="email" placeholder="Enter Email">
+<input type="email" name="email" placeholder="Enter your email">
 
-<br><br>
-
-<label>Select Course</label>
-<select required>
+<label>Select Course *</label>
+<select name="course" required>
 <option value="">Choose Your Course</option>
-<option>DCA</option>
-<option>PGDCA</option>
-<option>Tally Prime</option>
-<option>Basic Computer</option>
-<option>CPCT</option>
-<option>Typing</option>
+<option value="DCA">DCA</option>
+<option value="PGDCA">PGDCA</option>
+<option value="Tally Prime">Tally Prime</option>
+<option value="Basic Computer">Basic Computer</option>
+<option value="CPCT">CPCT</option>
+<option value="Typing">Typing</option>
 </select>
 
-<br><br>
-
 <label>Address</label>
-<textarea placeholder="Enter Your Address"
-rows="3" style="width:100%;"></textarea>
+<textarea name="address" rows="3" placeholder="Enter your address"></textarea>
 
-<br><br>
-
-<button type="submit"
-style="background:#073b78;color:white;
-padding:13px;width:100%;border:0;border-radius:6px;">
-Submit Admission Form
-</button>
-
+<button type="submit" class="submit-btn">Submit Admission Form</button>
 </form>
 </section>
 
-<style>
-#admission input,
-#admission select,
-#admission textarea {
-    width:100%;
-    padding:12px;
-    border:1px solid #ccc;
-    border-radius:6px;
-    box-sizing:border-box;
-}
-</style>
-
-<script>
-document.getElementById("admissionForm")
-.addEventListener("submit", function(event) {
-    event.preventDefault();
-    alert("Demo Form Submitted Successfully!");
-});
-</script>
+<section class="contact" id="contact">
+<h2>Contact Us</h2>
+<p><strong>RAM COMPUTER & IT</strong></p>
+<p>Admissions and Course Information</p>
+<p>Contact details will be updated soon.</p>
+</section>
 
 <footer>
-    <p>© 2026 RAM COMPUTER & IT</p>
-    <p>All Rights Reserved.</p>
+<p>© 2026 RAM COMPUTER & IT</p>
+<p>All Rights Reserved.</p>
 </footer>
 
 </body>
