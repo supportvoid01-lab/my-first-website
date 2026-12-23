@@ -4,48 +4,299 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>RAM COMPUTER & IT | Computer Institute</title>
-<meta name="description" content="Learn DCA, PGDCA, Tally Prime, Basic Computer, CPCT and Typing at RAM COMPUTER & IT.">
+
+<title>RAM COMPUTER & IT | Learn Computer Skills</title>
+<meta name="description" content="Join RAM COMPUTER & IT for DCA, PGDCA, Tally Prime, Basic Computer, CPCT and Typing courses. Online and Offline classes available.">
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#f4f8ff;color:#172b4d;line-height:1.6}
-nav{background:#073b78;color:white;padding:16px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
-.logo{font-size:22px;font-weight:bold}
-nav a{color:white;text-decoration:none;margin:0 8px;font-size:14px}
-nav a:hover{color:#ffd166}
-.hero{background:linear-gradient(120deg,#073b78,#1685d8);color:white;text-align:center;padding:85px 20px}
-.hero h1{font-size:38px;margin-bottom:12px}
-.hero p{font-size:18px;margin-bottom:25px}
-.btn{display:inline-block;background:#fff;color:#073b78;padding:12px 24px;border-radius:7px;text-decoration:none;font-weight:bold}
-.btn:hover{background:#ffd166}
-section{padding:60px 7%;text-align:center}
-h2{color:#073b78;margin-bottom:25px;font-size:29px}
-.course-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:20px}
-.course{background:white;padding:28px 15px;border-radius:12px;box-shadow:0 3px 15px #dce6f5;transition:.2s}
-.course:hover{transform:translateY(-5px)}
-.course h3{color:#1269b5;margin-bottom:10px}
-.course-icon{font-size:32px;margin-bottom:8px}
-.about{background:white}
-.about p{max-width:750px;margin:auto}
-.contact{background:#e5f1ff}
-.admission{background:#eaf3ff}
-form{max-width:550px;margin:auto;background:white;padding:28px;border-radius:12px;box-shadow:0 3px 15px #dce6f5;text-align:left}
-label{display:block;margin:12px 0 5px;font-weight:bold}
-input,select,textarea{width:100%;padding:12px;border:1px solid #ccd5e1;border-radius:6px;font-size:15px}
-textarea{resize:vertical}
-.submit-btn{width:100%;margin-top:20px;background:#073b78;color:white;padding:14px;border:0;border-radius:7px;font-size:16px;font-weight:bold;cursor:pointer}
-.submit-btn:hover{background:#1269b5}
-footer{background:#073b78;color:white;text-align:center;padding:22px}
-@media(max-width:600px){
-nav{justify-content:center;text-align:center}
-nav a{display:inline-block;margin:5px}
-.hero h1{font-size:29px}
-section{padding:45px 18px}
-h2{font-size:25px}
-} 
-/* WhatsApp Floating Button */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+    color: #172b4d;
+    line-height: 1.6;
+}
+
+/* NAVIGATION */
+nav {
+    background: #073b78;
+    color: white;
+    padding: 16px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 8px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(120deg, #073b78, #1685d8);
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.btn {
+    display: inline-block;
+    background: white;
+    color: #073b78;
+    padding: 13px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 18px;
+}
+
+.btn:hover {
+    background: #ffd166;
+}
+
+/* COMMON SECTION */
+section {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+h2 {
+    color: #073b78;
+    margin-bottom: 12px;
+    font-size: 31px;
+}
+
+.section-subtitle {
+    color: #64748b;
+    margin-bottom: 35px;
+}
+
+/* COURSE CARDS */
+#courses {
+    background: #f4f7fc;
+}
+
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.course-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 22px rgba(20, 50, 90, 0.10);
+    transition: 0.3s;
+    text-align: left;
+}
+
+.course-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(20, 50, 90, 0.18);
+}
+
+.course-image {
+    width: 100%;
+    height: 185px;
+    object-fit: cover;
+    display: block;
+}
+
+.course-content {
+    padding: 20px;
+}
+
+.course-content h3 {
+    color: #073b78;
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.course-description {
+    color: #64748b;
+    font-size: 14px;
+    min-height: 45px;
+    margin-bottom: 15px;
+}
+
+.fee-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 16px 0;
+}
+
+.fee {
+    padding: 13px 8px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.offline {
+    background: #edf4ff;
+    border: 1px solid #c8dcff;
+}
+
+.online {
+    background: #e9fff3;
+    border: 1px solid #b9ebce;
+}
+
+.fee-label {
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    color: #52647c;
+}
+
+.fee-amount {
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 4px;
+}
+
+.offline .fee-amount {
+    color: #073b78;
+}
+
+.online .fee-amount {
+    color: #078449;
+}
+
+.enroll-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    background: #073b78;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.2s;
+}
+
+.enroll-btn:hover {
+    background: #1685d8;
+}
+
+/* ABOUT */
+.about {
+    background: white;
+}
+
+.about p {
+    max-width: 780px;
+    margin: auto;
+    color: #52647c;
+}
+
+/* ADMISSION */
+.admission {
+    background: #eaf3ff;
+}
+
+form {
+    max-width: 550px;
+    margin: auto;
+    background: white;
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px #dce6f5;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin: 12px 0 5px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.submit-btn {
+    width: 100%;
+    margin-top: 20px;
+    background: #073b78;
+    color: white;
+    padding: 14px;
+    border: 0;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background: #1269b5;
+}
+
+/* CONTACT */
+.contact {
+    background: #e5f1ff;
+}
+
+.contact p {
+    margin: 7px 0;
+}
+
+/* FOOTER */
+footer {
+    background: #073b78;
+    color: white;
+    text-align: center;
+    padding: 24px;
+}
+
+/* WHATSAPP BUTTON */
 .whatsapp-button {
     position: fixed;
     bottom: 22px;
@@ -60,145 +311,387 @@ h2{font-size:25px}
     box-shadow: 0 3px 12px #999;
     z-index: 9999;
 }
+
 .whatsapp-button:hover {
     background: #128C7E;
 }
 
+/* MOBILE DESIGN */
+@media(max-width: 600px) {
+    nav {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .hero {
+        padding: 65px 18px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    section {
+        padding: 45px 18px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    .course-container {
+        grid-template-columns: 1fr;
+    }
+
+    .course-image {
+        height: 200px;
+    }
+}
 </style>
 </head>
 
 <body>
 
+<!-- NAVIGATION -->
 <nav>
-<div class="logo">RAM COMPUTER & IT</div>
-<div>
-<a href="#home">Home</a>
-<a href="#courses">Courses</a>
-<a href="#about">About</a>
-<a href="#admission">Admission</a>
-<a href="#contact">Contact</a>
-</div>
+    <div class="logo">RAM COMPUTER & IT</div>
+
+    <div>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#about">About</a>
+        <a href="#admission">Admission</a>
+        <a href="#contact">Contact</a>
+    </div>
 </nav>
 
+<!-- HERO SECTION -->
 <div class="hero" id="home">
-<h1>Welcome to RAM COMPUTER & IT</h1>
-<p>Learn Computer Skills With Ram Sir</p>
-<p>Build Your Skills. Build Your Future.</p>
-<a href="#admission" class="btn">Apply for Admission</a>
+    <h1>Welcome to RAM COMPUTER & IT</h1>
+    <p>Learn Computer Skills With Ram Sir</p>
+    <p>Build Your Skills. Build Your Future.</p>
+
+    <a href="#courses" class="btn">Explore Our Courses</a>
 </div>
 
+<!-- COURSES SECTION -->
 <section id="courses">
-<h2>Our Courses</h2>
-<div class="course-container">
 
-<div class="course">
-<div class="course-icon">💻</div>
-<h3>DCA</h3>
-<p>Diploma in Computer Applications</p>
-</div>
+    <h2>Our Courses & Fees</h2>
 
-<div class="course">
-<div class="course-icon">🎓</div>
-<h3>PGDCA</h3>
-<p>Post Graduate Diploma in Computer Applications</p>
-</div>
+    <p class="section-subtitle">
+        Choose Your Course – Online & Offline Classes Available
+    </p>
 
-<div class="course">
-<div class="course-icon">📊</div>
-<h3>Tally Prime</h3>
-<p>Accounting and GST Training</p>
-</div>
+    <div class="course-container">
 
-<div class="course">
-<div class="course-icon">🖥️</div>
-<h3>Basic Computer</h3>
-<p>Learn Computer From Zero</p>
-</div>
+        <!-- DCA -->
+        <div class="course-card">
+            <img
+                class="course-image"
+                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"
+                alt="DCA computer course">
 
-<div class="course">
-<div class="course-icon">⌨️</div>
-<h3>CPCT</h3>
-<p>Computer Proficiency Training</p>
-</div>
+            <div class="course-content">
+                <h3>DCA</h3>
+                <p class="course-description">
+                    Diploma in Computer Applications
+                </p>
 
-<div class="course">
-<div class="course-icon">✍️</div>
-<h3>Typing</h3>
-<p>Hindi and English Typing</p>
-</div>
+                <div class="fee-box">
+                    <div class="fee offline">
+                        <span class="fee-label">OFFLINE</span>
+                        <span class="fee-amount">₹12,000</span>
+                    </div>
 
-</div>
+                    <div class="fee online">
+                        <span class="fee-label">ONLINE</span>
+                        <span class="fee-amount">₹9,000</span>
+                    </div>
+                </div>
+
+                <a href="#admission" class="enroll-btn" data-course="DCA">
+                    Enroll Now →
+                </a>
+            </div>
+        </div>
+
+        <!-- PGDCA -->
+        <div class="course-card">
+            <img
+                class="course-image"
+                src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=80"
+                alt="PGDCA computer training">
+
+            <div class="course-content">
+                <h3>PGDCA</h3>
+                <p class="course-description">
+                    Post Graduate Diploma in Computer Applications
+                </p>
+
+                <div class="fee-box">
+                    <div class="fee offline">
+                        <span class="fee-label">OFFLINE</span>
+                        <span class="fee-amount">₹14,000</span>
+                    </div>
+
+                    <div class="fee online">
+                        <span class="fee-label">ONLINE</span>
+                        <span class="fee-amount">₹10,000</span>
+                    </div>
+                </div>
+
+                <a href="#admission" class="enroll-btn" data-course="PGDCA">
+                    Enroll Now →
+                </a>
+            </div>
+        </div>
+
+        <!-- BASIC COMPUTER -->
+        <div class="course-card">
+            <img
+                class="course-image"
+                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"
+                alt="Basic computer learning">
+
+            <div class="course-content">
+                <h3>Basic Computer</h3>
+                <p class="course-description">
+                    Learn Computer From Zero
+                </p>
+
+                <div class="fee-box">
+                    <div class="fee offline">
+                        <span class="fee-label">OFFLINE</span>
+                        <span class="fee-amount">₹5,000</span>
+                    </div>
+
+                    <div class="fee online">
+                        <span class="fee-label">ONLINE</span>
+                        <span class="fee-amount">₹2,500</span>
+                    </div>
+                </div>
+
+                <a href="#admission" class="enroll-btn" data-course="Basic Computer">
+                    Enroll Now →
+                </a>
+            </div>
+        </div>
+
+        <!-- TALLY -->
+        <div class="course-card">
+            <img
+                class="course-image"
+                src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=80"
+                alt="Tally Prime accounting course">
+
+            <div class="course-content">
+                <h3>Tally Prime</h3>
+                <p class="course-description">
+                    Accounting and GST Training
+                </p>
+
+                <div class="fee-box">
+                    <div class="fee offline">
+                        <span class="fee-label">OFFLINE</span>
+                        <span class="fee-amount">₹6,000</span>
+                    </div>
+
+                    <div class="fee online">
+                        <span class="fee-label">ONLINE</span>
+                        <span class="fee-amount">₹3,000</span>
+                    </div>
+                </div>
+
+                <a href="#admission" class="enroll-btn" data-course="Tally Prime">
+                    Enroll Now →
+                </a>
+            </div>
+        </div>
+
+        <!-- CPCT -->
+        <div class="course-card">
+            <img
+                class="course-image"
+                src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=80"
+                alt="CPCT exam preparation">
+
+            <div class="course-content">
+                <h3>CPCT</h3>
+                <p class="course-description">
+                    Computer Proficiency Test Preparation
+                </p>
+
+                <div class="fee-box">
+                    <div class="fee offline">
+                        <span class="fee-label">OFFLINE</span>
+                        <span class="fee-amount">₹5,000</span>
+                    </div>
+
+                    <div class="fee online">
+                        <span class="fee-label">ONLINE</span>
+                        <span class="fee-amount">₹2,500</span>
+                    </div>
+                </div>
+
+                <a href="#admission" class="enroll-btn" data-course="CPCT">
+                    Enroll Now →
+                </a>
+            </div>
+        </div>
+
+        <!-- TYPING -->
+        <div class="course-card">
+            <img
+                class="course-image"
+                src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=900&q=80"
+                alt="Typing course keyboard">
+
+            <div class="course-content">
+                <h3>Typing</h3>
+                <p class="course-description">
+                    Hindi and English Typing Practice
+                </p>
+
+                <div class="fee-box">
+                    <div class="fee offline">
+                        <span class="fee-label">OFFLINE</span>
+                        <span class="fee-amount">₹500 / Hour</span>
+                    </div>
+
+                    <div class="fee online">
+                        <span class="fee-label">ONLINE</span>
+                        <span class="fee-amount">FREE</span>
+                    </div>
+                </div>
+
+                <a href="#admission" class="enroll-btn" data-course="Typing">
+                    Enroll Now →
+                </a>
+            </div>
+        </div>
+
+    </div>
 </section>
 
+<!-- ABOUT SECTION -->
 <section class="about" id="about">
-<h2>About Our Institute</h2>
-<p>
-RAM COMPUTER & IT provides computer education and practical training
-to students. Our aim is to help students learn useful computer skills
-and build a better future.
-</p>
+
+    <h2>About Our Institute</h2>
+
+    <p>
+        RAM COMPUTER & IT provides computer education and practical
+        training to students. Our aim is to help students learn useful
+        computer skills and build a better future.
+    </p>
+
 </section>
 
+<!-- ADMISSION SECTION -->
 <section class="admission" id="admission">
-<h2>Student Admission Form</h2>
-<p style="margin-bottom:20px">Fill in your details to apply for admission.</p>
 
-<form action="https://script.google.com/macros/s/AKfycbxK-gEDDZ4ivpHfs585TLERMKNuEX9VOMzTlbHnV6IWBuzSDaOmK3OsuGt062dl9HNA0w/exec"
-method="POST" target="_blank">
+    <h2>Student Admission Form</h2>
 
-<label>Student Name *</label>
-<input type="text" name="studentName" placeholder="Enter your full name" required>
+    <p style="margin-bottom:20px">
+        Fill in your details to apply for admission.
+    </p>
 
-<label>Mobile Number *</label>
-<input type="tel" name="mobile" placeholder="Enter 10 digit mobile number"
-pattern="[0-9]{10}" maxlength="10" required>
+    <form
+        action="https://script.google.com/macros/s/AKfycbxK-gEDDZ4ivpHfs585TLERMKNuEX9VOMzTlbHnV6IWBuzSDaOmK3OsuGt062dl9HNA0w/exec"
+        method="POST"
+        target="_blank">
 
-<label>Email Address</label>
-<input type="email" name="email" placeholder="Enter your email">
+        <label>Student Name *</label>
+        <input
+            type="text"
+            name="studentName"
+            placeholder="Enter your full name"
+            required>
 
-<label>Select Course *</label>
-<select name="course" required>
-<option value="">Choose Your Course</option>
-<option value="DCA">DCA</option>
-<option value="PGDCA">PGDCA</option>
-<option value="Tally Prime">Tally Prime</option>
-<option value="Basic Computer">Basic Computer</option>
-<option value="CPCT">CPCT</option>
-<option value="Typing">Typing</option>
-</select>
+        <label>Mobile Number *</label>
+        <input
+            type="tel"
+            name="mobile"
+            placeholder="Enter 10 digit mobile number"
+            pattern="[0-9]{10}"
+            maxlength="10"
+            required>
 
-<label>Address</label>
-<textarea name="address" rows="3" placeholder="Enter your address"></textarea>
+        <label>Email Address</label>
+        <input
+            type="email"
+            name="email"
+            placeholder="Enter your email">
 
-<button type="submit" class="submit-btn">Submit Admission Form</button>
-</form>
+        <label>Select Course *</label>
+        <select name="course" id="courseSelect" required>
+            <option value="">Choose Your Course</option>
+            <option value="DCA">DCA</option>
+            <option value="PGDCA">PGDCA</option>
+            <option value="Tally Prime">Tally Prime</option>
+            <option value="Basic Computer">Basic Computer</option>
+            <option value="CPCT">CPCT</option>
+            <option value="Typing">Typing</option>
+        </select>
+
+        <label>Address</label>
+        <textarea
+            name="address"
+            rows="3"
+            placeholder="Enter your address"></textarea>
+
+        <button type="submit" class="submit-btn">
+            Submit Admission Form
+        </button>
+
+    </form>
 </section>
 
+<!-- CONTACT SECTION -->
 <section class="contact" id="contact">
-<h2>Contact Us</h2>
-<p><strong>RAM COMPUTER & IT</strong></p>
-<p>Admissions and Course Information</p>
-<p>Contact details will be updated soon.</p>
+
+    <h2>Contact Us</h2>
+
+    <p><strong>RAM COMPUTER & IT</strong></p>
+    <p>Admissions and Course Information</p>
+    <p>WhatsApp: +91 7415294855</p>
+
 </section>
 
-<footer>
-<p>© 2026 RAM COMPUTER & IT</p>
-<p>All Rights Reserved.</p>
-</footer>
+<!-- FOOTER -->
 <footer>
     <p>© 2026 RAM COMPUTER & IT</p>
     <p>All Rights Reserved.</p>
 </footer>
 
-<!-- WhatsApp Button -->
-<a class="whatsapp-button"
-href="https://wa.me/917415294855?text=Hello%20Ram%20Sir,%20I%20want%20course%20information."
-target="_blank"
-rel="noopener noreferrer">
-WhatsApp Us
+<!-- WHATSAPP BUTTON -->
+<a
+    class="whatsapp-button"
+    href="https://wa.me/917415294855?text=Hello%20Ram%20Sir,%20I%20want%20course%20information."
+    target="_blank"
+    rel="noopener noreferrer">
+    WhatsApp Us
 </a>
 
-</body>
-</html>
+<!-- AUTO SELECT COURSE -->
+<script>
+document.querySelectorAll(".enroll-btn").forEach(function(button) {
+
+    button.addEventListener("click", function() {
+
+        const selectedCourse = this.getAttribute("data-course");
+
+        document.getElementById("courseSelect").value = selectedCourse;
+
+    });
+
+});
+</script>
+
 </body>
 </html>
