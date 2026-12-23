@@ -2,56 +2,208 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ram Computer & IT</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background: #f2f6ff;
-            text-align: center;
-        }
-        header {
-            background: #123c69;
-            color: white;
-            padding: 35px;
-        }
-        h1 {
-            margin: 0;
-        }
-        .courses {
-            background: white;
-            margin: 25px auto;
-            padding: 25px;
-            max-width: 500px;
-            border-radius: 12px;
-        }
-        button {
-            background: #123c69;
-            color: white;
-            padding: 12px 25px;
-            border: none;
-            border-radius: 6px;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAM COMPUTER & IT</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f8ff;
+    color: #172b4d;
+}
+
+nav {
+    background: #073b78;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+}
+
+.hero {
+    background: linear-gradient(120deg, #073b78, #1685d8);
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: white;
+    color: #073b78;
+    padding: 13px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 60px 7%;
+    text-align: center;
+}
+
+h2 {
+    color: #073b78;
+    margin-bottom: 25px;
+}
+
+.course-container {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.course {
+    background: white;
+    padding: 30px 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px #dce6f5;
+}
+
+.course h3 {
+    color: #1269b5;
+    margin-bottom: 10px;
+}
+
+.about {
+    background: white;
+}
+
+.contact {
+    background: #e5f1ff;
+}
+
+footer {
+    background: #073b78;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+@media(max-width:600px) {
+    nav {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+}
+</style>
 </head>
+
 <body>
 
-    <header>
-        <h1>RAM COMPUTER & IT</h1>
-        <p>Learn Computer Skills With Ram Sir</p>
-    </header>
-
-    <div class="courses">
-        <h2>Our Courses</h2>
-        <p>DCA</p>
-        <p>PGDCA</p>
-        <p>Tally Prime</p>
-        <p>Basic Computer</p>
-        <p>CPCT & Typing</p>
-        <button>Contact Us</button>
+<nav>
+    <div class="logo">RAM COMPUTER & IT</div>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
     </div>
+</nav>
+
+<div class="hero" id="home">
+    <h1>Welcome to RAM COMPUTER & IT</h1>
+    <p>Learn Computer Skills With Ram Sir</p>
+    <a href="#courses" class="btn">Explore Courses</a>
+</div>
+
+<section id="courses">
+    <h2>Our Courses</h2>
+
+    <div class="course-container">
+
+        <div class="course">
+            <h3>DCA</h3>
+            <p>Diploma in Computer Applications</p>
+        </div>
+
+        <div class="course">
+            <h3>PGDCA</h3>
+            <p>Post Graduate Diploma in Computer Applications</p>
+        </div>
+
+        <div class="course">
+            <h3>Tally Prime</h3>
+            <p>Accounting and GST Training</p>
+        </div>
+
+        <div class="course">
+            <h3>Basic Computer</h3>
+            <p>Learn Computer From Zero</p>
+        </div>
+
+        <div class="course">
+            <h3>CPCT</h3>
+            <p>Computer Proficiency Training</p>
+        </div>
+
+        <div class="course">
+            <h3>Typing</h3>
+            <p>Hindi and English Typing</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>About Our Institute</h2>
+    <p>
+        RAM COMPUTER & IT provides computer education
+        and practical training to students.
+        Learn new computer skills and build your future.
+    </p>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Admissions and Course Information</p>
+    <p>Contact details will be updated soon.</p>
+</section>
+
+<footer>
+    <p>© 2026 RAM COMPUTER & IT</p>
+    <p>All Rights Reserved.</p>
+</footer>
 
 </body>
 </html>
