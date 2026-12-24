@@ -1,38 +1,188 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Student Login | RAM COMPUTER & IT</title>
+<title>Student Portal | RAM COMPUTER & IT</title>
+
 <style>
-*{box-sizing:border-box;font-family:"Times New Roman",serif}
-body{margin:0;background:#f1f5ff;display:flex;justify-content:center;align-items:center;min-height:100vh}
-.login-box{background:white;padding:30px;border-radius:15px;width:90%;max-width:390px;box-shadow:0 5px 25px #0002}
-h2{text-align:center;color:#173b75}
-p{text-align:center;color:#555}
-input{width:100%;padding:13px;margin:10px 0;border:1px solid #ccc;border-radius:7px;font-size:16px}
-button{width:100%;padding:13px;background:#174b9b;color:white;border:0;border-radius:7px;font-size:17px;cursor:pointer}
-#message{margin-top:15px;text-align:center}
+* {
+  box-sizing: border-box;
+  font-family: "Times New Roman", serif;
+}
+
+body {
+  margin: 0;
+  background: #f1f5ff;
+  color: #173b75;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  max-width: 650px;
+  margin: 40px auto;
+}
+
+.box {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px #0002;
+}
+
+h2, h3 {
+  text-align: center;
+}
+
+input {
+  width: 100%;
+  padding: 13px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 17px;
+}
+
+button {
+  padding: 12px;
+  border: 0;
+  border-radius: 7px;
+  background: #174b9b;
+  color: white;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+#loginBtn {
+  width: 100%;
+}
+
+.logout {
+  background: #dc3545;
+  width: 100%;
+  margin-top: 20px;
+}
+
+#message {
+  text-align: center;
+  margin-top: 15px;
+}
+
+#dashboard {
+  display: none;
+}
+
+.info {
+  background: #f1f5ff;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+}
+
+.info span {
+  display: block;
+  color: #555;
+  font-size: 14px;
+}
+
+.info strong {
+  font-size: 20px;
+}
+
+.status {
+  text-align: center;
+  color: green;
+  font-weight: bold;
+}
 </style>
 </head>
+
 <body>
-<div class="login-box">
+
+<div class="container">
+
+<div class="box" id="loginBox">
+
 <h2>RAM COMPUTER & IT</h2>
-<p>Student Login Portal</p>
+<p style="text-align:center">Student Login Portal</p>
+
 <form id="loginForm">
+
 <input id="studentId" placeholder="Enter Student ID" required>
+
 <input id="password" type="password" placeholder="Enter Password" required>
-<button type="submit">Login</button>
+
+<button id="loginBtn" type="submit">Login</button>
+
 </form>
+
 <div id="message"></div>
+
 </div>
 
-<script type="module">
-import { initializeApp } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js";
-import { getAuth, signInWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js";
 
-  const firebaseConfig = {
+<div class="box" id="dashboard">
+
+<h2>RAM COMPUTER & IT</h2>
+<h3>Student Dashboard</h3>
+
+<div class="info">
+<span>Student Name</span>
+<strong id="studentName">-</strong>
+</div>
+
+<div class="info">
+<span>Student ID</span>
+<strong id="studentIdShow">-</strong>
+</div>
+
+<div class="info">
+<span>Course</span>
+<strong id="course">-</strong>
+</div>
+
+<div class="info">
+<span>Total Fees</span>
+<strong id="totalFees">-</strong>
+</div>
+
+<div class="info">
+<span>Paid Fees</span>
+<strong id="paidFees">-</strong>
+</div>
+
+<div class="info">
+<span>Remaining Fees</span>
+<strong id="remainingFees">-</strong>
+</div>
+
+<div class="status" id="status"></div>
+
+<button class="logout" id="logoutBtn">Logout</button>
+
+</div>
+
+</div>
+
+
+<script type="module">
+
+import { initializeApp } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js";
+
+import {
+  getAuth,
+  signInWithEmailAndPassword,
+  signOut
+} from "https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js";
+
+import {
+  getFirestore,
+  doc,
+  getDoc
+} from "https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js";
+
+const firebaseConfig = {
   apiKey: "AIzaSyD93bU94f-wiByMY8Y18_I09_EDbgN5hTg",
   authDomain: "ram-computer-it.firebaseapp.com",
   projectId: "ram-computer-it",
@@ -40,27 +190,91 @@ import { getAuth, signInWithEmailAndPassword } from "https://www.gstatic.com/fir
   messagingSenderId: "186862455616",
   appId: "1:186862455616:web:27ec6e79fbb9fa6a3988a5"
 };
-
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
+const db = getFirestore(app);
 
-document.getElementById("loginForm").addEventListener("submit", async (e) => {
+
+const loginForm = document.getElementById("loginForm");
+const message = document.getElementById("message");
+
+loginForm.addEventListener("submit", async (e) => {
+
   e.preventDefault();
 
-  const id = document.getElementById("studentId").value.trim();
+  const id = document.getElementById("studentId").value.trim().toUpperCase();
   const password = document.getElementById("password").value;
-  const message = document.getElementById("message");
+
+  message.textContent = "Please wait...";
+  message.style.color = "blue";
 
   try {
+
     const email = id.toLowerCase() + "@students.ramcomputerit.in";
-    await signInWithEmailAndPassword(auth, email, password);
-    message.textContent = "Login Successful!";
-    message.style.color = "green";
+
+    const result = await signInWithEmailAndPassword(auth, email, password);
+
+    const user = result.user;
+
+    const studentRef = doc(db, "students", id);
+    const studentSnap = await getDoc(studentRef);
+
+    if (!studentSnap.exists()) {
+      throw new Error("Student record not found.");
+    }
+
+    const student = studentSnap.data();
+
+    if (student.authUid !== user.uid) {
+      throw new Error("Student verification failed.");
+    }
+
+    document.getElementById("studentName").textContent = student.name || "-";
+    document.getElementById("studentIdShow").textContent = student.studentId || id;
+    document.getElementById("course").textContent = student.course || "-";
+
+    const total = Number(student.totalFees || 0);
+    const paid = Number(student.paidFees || 0);
+    const remaining = Math.max(0, total - paid);
+
+    document.getElementById("totalFees").textContent = "₹" + total.toLocaleString("en-IN");
+    document.getElementById("paidFees").textContent = "₹" + paid.toLocaleString("en-IN");
+    document.getElementById("remainingFees").textContent = "₹" + remaining.toLocaleString("en-IN");
+
+    document.getElementById("status").textContent =
+      "Admission Status: " + (student.status || "Not Available");
+
+    document.getElementById("loginBox").style.display = "none";
+    document.getElementById("dashboard").style.display = "block";
+
   } catch (error) {
-    message.textContent = "Invalid Student ID or Password.";
+
+    message.textContent = "Login failed. Student ID, password या student record जाँचें।";
     message.style.color = "red";
+
+    if (auth.currentUser) {
+      await signOut(auth);
+    }
+
   }
+
 });
+
+
+document.getElementById("logoutBtn").addEventListener("click", async () => {
+
+  await signOut(auth);
+
+  document.getElementById("dashboard").style.display = "none";
+  document.getElementById("loginBox").style.display = "block";
+
+  loginForm.reset();
+  message.textContent = "You have logged out successfully.";
+  message.style.color = "green";
+
+});
+
 </script>
+
 </body>
 </html>
