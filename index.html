@@ -635,6 +635,26 @@ document.querySelectorAll(".enroll-btn").forEach(function(button) {
     });
 });
 </script>
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js";
+  import { getAuth } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js";
+  import { getFirestore } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js";
 
+  // अपना Firebase Configuration यहाँ डालें
+   const firebaseConfig = {
+  apiKey: "AIzaSyD93bU94f-wiByMY8Y18_I09_EDbgN5hTg",
+  authDomain: "ram-computer-it.firebaseapp.com",
+  projectId: "ram-computer-it",
+  storageBucket: "ram-computer-it.firebasestorage.app",
+  messagingSenderId: "186862455616",
+  appId: "1:186862455616:web:27ec6e79fbb9fa6a3988a5"
+};
+
+  const app = initializeApp(firebaseConfig);
+  const auth = getAuth(app);
+  const db = getFirestore(app);
+
+  console.log("Firebase Connected Successfully!");
+</script>
 </body>
 </html>
