@@ -245,8 +245,8 @@ async function loadStudents() {
       const student = studentDoc.data();
       const id = studentDoc.id;
 
-      const total = Number(student.totalFees || 0);
-      const paid = Number(student.paidFees || 0);
+     const total = Number(student["totalFees"] ?? 0);
+      const paid = Number(student["paidFees"] ?? 0);
 
       totalFees += total;
       paidFees += paid;
