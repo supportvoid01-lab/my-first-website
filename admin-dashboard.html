@@ -246,6 +246,8 @@ async function loadStudents() {
       const id = studentDoc.id;
 
      const total = Number(student["totalFees"] ?? 0);
+      console.log("Student Data:", student);
+console.log("Total Fees Field:", student.totalFees);
       const paid = Number(student["paidFees"] ?? 0);
 
       totalFees += total;
