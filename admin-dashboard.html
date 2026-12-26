@@ -289,7 +289,8 @@ async function loadStudents() {
       updateButton.addEventListener("click", async () => {
 
         const newPaid = Number(feeInput.value);
-
+        console.log("Entered Fee:", feeInput.value, "Total Fee:", total);
+        
         if (
           !Number.isSafeInteger(newPaid) ||
           newPaid < 0 ||
