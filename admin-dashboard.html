@@ -237,7 +237,7 @@ async function loadStudents() {
 
     list.replaceChildren();
 
-    let totalFees = 0;
+    let totalfees = 0;
     let paidFees = 0;
 
     snapshot.forEach((studentDoc) => {
@@ -245,12 +245,12 @@ async function loadStudents() {
       const student = studentDoc.data();
       const id = studentDoc.id;
 
-     const total = Number(student["totalFees"] ?? 0);
+     const total = Number(student["totalfees"] ?? 0);
       console.log("Student Data:", student);
-console.log("Total Fees Field:", student.totalFees);
+console.log("Total Fees Field:", student.totalfees);
       const paid = Number(student["paidFees"] ?? 0);
 
-      totalFees += total;
+      totalfees += total;
       paidFees += paid;
 
       const card = document.createElement("div");
@@ -326,9 +326,9 @@ console.log("Total Fees Field:", student.totalFees);
 
     summary.textContent =
       "Total Students: " + snapshot.size +
-      " | Total Fees: ₹" + totalFees.toLocaleString("en-IN") +
+      " | Total Fees: ₹" + totalfees.toLocaleString("en-IN") +
       " | Fees Received: ₹" + paidFees.toLocaleString("en-IN") +
-      " | Remaining: ₹" + Math.max(0, totalFees-paidFees).toLocaleString("en-IN");
+      " | Remaining: ₹" + Math.max(0, totalfees-paidFees).toLocaleString("en-IN");
 
     if (snapshot.empty) {
       list.textContent = "No student records found.";
